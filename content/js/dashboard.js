@@ -173,7 +173,7 @@ $(document).ready(function() {
     });
 
     // Creates APDEX table
-    createTable($("#apdexTable"), {"supportsControllersDiscrimination": true, "overall": {"data": [0.9652777777777778, 500, 1500, "Total"], "isController": false}, "titles": ["Apdex", "T (Toleration threshold)", "F (Frustration threshold)", "Label"], "items": [{"data": [0.9654354456116571, 500, 1500, "List User"], "isController": false}, {"data": [0.5, 500, 1500, "User Login"], "isController": false}]}, function(index, item){
+    createTable($("#apdexTable"), {"supportsControllersDiscrimination": true, "overall": {"data": [0.9601964769647696, 500, 1500, "Total"], "isController": false}, "titles": ["Apdex", "T (Toleration threshold)", "F (Frustration threshold)", "Label"], "items": [{"data": [0.9605218569976279, 500, 1500, "List User"], "isController": false}, {"data": [0.0, 500, 1500, "User Login"], "isController": false}]}, function(index, item){
         switch(index){
             case 0:
                 item = item.toFixed(3);
@@ -187,7 +187,7 @@ $(document).ready(function() {
     }, [[0, 0]], 3);
 
     // Create statistics table
-    createTable($("#statisticsTable"), {"supportsControllersDiscrimination": true, "overall": {"data": ["Total", 2952, 0, 0.0, 318.4678184281846, 239, 891, 296.0, 426.0, 536.3499999999999, 758.6399999999976, 29.640042170791705, 17.137090764471107, 11.287462269064712], "isController": false}, "titles": ["Label", "#Samples", "FAIL", "Error %", "Average", "Min", "Max", "Median", "90th pct", "95th pct", "99th pct", "Transactions/s", "Received", "Sent"], "items": [{"data": ["List User", 2951, 0, 0.0, 318.30057607590544, 239, 891, 296.0, 426.0, 534.2000000000003, 729.6000000000008, 30.030121707982254, 17.36116411242724, 11.437253384876053], "isController": false}, {"data": ["User Login", 1, 0, 0.0, 812.0, 812, 812, 812.0, 812.0, 812.0, 812.0, 1.2315270935960592, 0.8887680880541872, 0.31870574199507384], "isController": false}]}, function(index, item){
+    createTable($("#statisticsTable"), {"supportsControllersDiscrimination": true, "overall": {"data": ["Total", 2952, 0, 0.0, 318.7754065040661, 237, 1678, 291.0, 474.7000000000003, 592.3499999999999, 799.0, 29.34101977934599, 43.803288223089154, 11.173589153041448], "isController": false}, "titles": ["Label", "#Samples", "FAIL", "Error %", "Average", "Min", "Max", "Median", "90th pct", "95th pct", "99th pct", "Transactions/s", "Received", "Sent"], "items": [{"data": ["List User", 2951, 0, 0.0, 318.31480853947795, 237, 897, 291.0, 474.0, 591.4000000000001, 799.0, 30.038375016540954, 44.852222070596795, 11.440396734815403], "isController": false}, {"data": ["User Login", 1, 0, 0.0, 1678.0, 1678, 1678, 1678.0, 1678.0, 1678.0, 1678.0, 0.5959475566150179, 0.43008324642431467, 0.15422470947556616], "isController": false}]}, function(index, item){
         switch(index){
             // Errors pct
             case 3:
